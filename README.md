@@ -1,0 +1,2 @@
+# Educational-indicators-analysis-in-Palestine
+This project provides a comprehensive data analysis of educational indicators in Palestine (West Bank and Gaza) using publicly available datasets from the World Bank. The project focuses on analyzing completion rates and out-of-school rates across different education levels, including gender-based comparisons. Techniques such as data cleaning, visualization, and outlier detection are used to extract insights and identify trends.
